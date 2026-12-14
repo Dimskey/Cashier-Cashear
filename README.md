@@ -98,4 +98,4 @@ You must provide your own Firebase configuration to run the app.
 
 ## License
 
-This application is open source and free to use for personal and business purposes.
+This application is under MIT Licence and free to use for personal and business purposes.
